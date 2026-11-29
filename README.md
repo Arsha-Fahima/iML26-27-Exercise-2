@@ -1,3 +1,11 @@
+**Team Hallucinators**
+
+| Name | ID |
+|---|---|
+| Antony, Kevin | 3985 |
+| Tajdeen, Arsha Fahima | 2174 |
+| Panikkassery Sudheer Kumar, Diya | 3689 |
+
 # IML WS 26/27 – Exercise 1: How does model fit affect feature-effect explanations?
 
 **Task (1 bonus point):** pick 2–3 datasets, fit models from underfit to overfit (and argue
