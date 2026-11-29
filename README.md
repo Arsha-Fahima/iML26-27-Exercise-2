@@ -178,7 +178,13 @@ figures/            plots used in README and slides
 
 ## AI usage
 
-> **TODO (required by the course rules: write this yourself and make it accurate).**
-> Describe honestly which parts were produced or helped by an AI assistant (e.g. Claude), which
-> parts you wrote or changed yourself, and how you checked the results. You must be able to
-> explain every line of code and every claim in the presentation.
+## AI usage
+
+Claude (Anthropic) was used for this project. It wrote the initial code
+and proposed the experimental design.
+
+We modified the code, ran the experiments ourselves,
+analysed the results,
+and built the presentation slides ourselves using the generated figures.
+We reviewed the code and results and take responsibility for everything
+in this repository.
