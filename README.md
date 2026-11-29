@@ -186,8 +186,6 @@ figures/            plots used in README and slides
 
 ## AI usage
 
-## AI usage
-
 Claude (Anthropic) was used for this project. It wrote the initial code
 and proposed the experimental design.
 
